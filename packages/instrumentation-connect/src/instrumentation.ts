@@ -41,11 +41,7 @@ export class ConnectInstrumentation extends InstrumentationBase {
       new InstrumentationNodeModuleDefinition(
         'connect',
         ['>=3.0.0 <4'],
-        (module: any) => {
-          const moduleExports =
-            module[Symbol.toStringTag] === 'Module'
-              ? module.default // ESM
-              : module; // CommonJS
+        moduleExports => {
           return this._patchConstructor(moduleExports);
         }
       ),
