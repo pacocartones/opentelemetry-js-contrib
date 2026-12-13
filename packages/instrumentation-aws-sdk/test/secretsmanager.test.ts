@@ -32,6 +32,8 @@ describe('SecretsManager', () => {
       'testId',
       'badarn:aws:secretsmanager:us-weast-1:123456789123:secret:testId123456',
       'arn:aws:secretsmanager:us-east-1:123456789123:secret:testId123456',
+      'arn:aws-cn:secretsmanager:cn-north-1:123456789123:secret:testId123456',
+      'arn:aws-us-gov:secretsmanager:us-gov-west-1:123456789123:secret:testId123456',
     ];
 
     testParams.forEach(secretId => {
@@ -54,7 +56,7 @@ describe('SecretsManager', () => {
         expect(getDescribeSecretSpans.length).toBe(1);
         const describeSecretSpan = getDescribeSecretSpans[0];
 
-        if (secretId.startsWith('arn:aws:secretsmanager:')) {
+        if (secretId.startsWith('arn:')) {
           expect(
             describeSecretSpan.attributes[ATTR_AWS_SECRETSMANAGER_SECRET_ARN]
           ).toBe(secretId);
