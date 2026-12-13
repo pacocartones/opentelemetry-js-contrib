@@ -22,7 +22,7 @@ export class SecretsManagerServiceExtension implements ServiceExtension {
     const spanAttributes: Attributes = {};
     if (
       typeof secretId === 'string' &&
-      /^arn:[^:]+:secretsmanager:/.test(secretId)
+      secretId.startsWith('arn:aws:secretsmanager:')
     ) {
       spanAttributes[ATTR_AWS_SECRETSMANAGER_SECRET_ARN] = secretId;
     }
