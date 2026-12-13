@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.74.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-nestjs-core-v0.73.1...instrumentation-nestjs-core-v0.74.0) (2026-12-13)
+
+
+### Features
+
+* **instrumentation-nestjs-core:** support NestJS 12 ([#3859](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3859)) ([735e775](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/735e7752ec3282eda493ac88379802eb059a5775))
+
 ## [0.73.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-nestjs-core-v0.73.0...instrumentation-nestjs-core-v0.73.1) (2026-12-03)
 
 

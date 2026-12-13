@@ -1,6 +1,6 @@
 {
   "name": "@opentelemetry/instrumentation-express",
-  "version": "0.74.1",
+  "version": "0.74.2",
   "description": "OpenTelemetry instrumentation for `express` http web application framework",
   "main": "./dist/index.cjs",
   "types": "./dist/index.d.cts",

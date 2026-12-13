@@ -1,6 +1,6 @@
 {
   "name": "@opentelemetry/instrumentation-pino",
-  "version": "0.72.1",
+  "version": "0.72.2",
   "description": "OpenTelemetry instrumentation for `pino` logger",
   "main": "./dist/index.cjs",
   "types": "./dist/index.d.cts",

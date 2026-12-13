@@ -1,6 +1,29 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.84.2](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/auto-instrumentations-node-v0.84.1...auto-instrumentations-node-v0.84.2) (2026-12-13)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @opentelemetry/instrumentation-aws-sdk bumped from ^0.81.1 to ^0.81.2
+    * @opentelemetry/instrumentation-express bumped from ^0.74.1 to ^0.74.2
+    * @opentelemetry/instrumentation-graphql bumped from ^0.74.1 to ^0.74.2
+    * @opentelemetry/instrumentation-knex bumped from ^0.70.1 to ^0.70.2
+    * @opentelemetry/instrumentation-mysql2 bumped from ^0.72.1 to ^0.73.0
+    * @opentelemetry/instrumentation-nestjs-core bumped from ^0.73.1 to ^0.74.0
+    * @opentelemetry/instrumentation-openai bumped from ^0.24.1 to ^0.25.0
+    * @opentelemetry/instrumentation-oracledb bumped from ^0.51.1 to ^0.51.2
+    * @opentelemetry/instrumentation-pg bumped from ^0.79.1 to ^0.79.2
+    * @opentelemetry/instrumentation-pino bumped from ^0.72.1 to ^0.72.2
+    * @opentelemetry/instrumentation-undici bumped from ^0.36.1 to ^0.37.0
+    * @opentelemetry/instrumentation-winston bumped from ^0.71.1 to ^0.71.2
+    * @opentelemetry/resource-detector-aws bumped from ^3.2.1 to ^3.2.2
+    * @opentelemetry/resource-detector-azure bumped from ^0.34.1 to ^0.35.0
+    * @opentelemetry/resource-detector-gcp bumped from ^0.61.1 to ^0.62.0
+
 ## [0.84.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/auto-instrumentations-node-v0.84.0...auto-instrumentations-node-v0.84.1) (2026-12-03)
 
 

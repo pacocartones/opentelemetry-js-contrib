@@ -1,6 +1,14 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.74.2](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-express-v0.74.1...instrumentation-express-v0.74.2) (2026-12-13)
+
+
+### Performance Improvements
+
+* **instrumentation-express:** find the layer callback without copying arguments ([#3973](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3973)) ([23f4b99](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/23f4b9997c048fe9748e6fc062ff9838e8a17061))
+* **instrumentation-express:** run layer handlers with context.with instead of context.bind ([#3998](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3998)) ([b8d7c00](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/b8d7c006b588081e53580ba75134d4f3f784ef8a))
+
 ## [0.74.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-express-v0.74.0...instrumentation-express-v0.74.1) (2026-12-03)
 
 

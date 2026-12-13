@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.37.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-undici-v0.36.1...instrumentation-undici-v0.37.0) (2026-12-13)
+
+
+### Features
+
+* **instrumentation-undici:** support declarative configuration ([#3985](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3985)) ([d650041](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/d6500419d128c5fe6bb97620e9b1986d5967e7f9))
+
 ## [0.36.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-undici-v0.36.0...instrumentation-undici-v0.36.1) (2026-12-03)
 
 
