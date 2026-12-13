@@ -22,10 +22,14 @@ export class LruMemoizerInstrumentation extends InstrumentationBase {
       new InstrumentationNodeModuleDefinition(
         'lru-memoizer',
         ['>=1.3 <4'],
-        moduleExports => {
+        (module: any) => {
           // moduleExports is a function which receives an options object,
           // and returns a "memoizer" function upon invocation.
           // We want to patch this "memoizer's" internal function
+          const moduleExports =
+            module[Symbol.toStringTag] === 'Module'
+              ? module.default // ESM
+              : module; // CommonJS
           const asyncMemoizer = function (this: unknown) {
             // This following function is invoked every time the user wants to get a (possible) memoized value
             // We replace it with another function in which we bind the current context to the last argument (callback)
